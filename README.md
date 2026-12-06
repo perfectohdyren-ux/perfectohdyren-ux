@@ -17,7 +17,7 @@ I build research-grade models and software at the intersection of applied mathem
 - **Languages & Tools:** Python, C++, LaTeX, Git
 - **Scientific & ML:** NumPy, SciPy, pandas, PyTorch
 - **Quant Finance:** Derivatives pricing, volatility modelling, stochastic calculus, market-making systems
-- **Web & Publishing:** [Add what you use for your blog, e.g. React, Next.js, Vercel]
+- **Web & Publishing:** 
 
 ---
 
